@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.work/
+.vercel/
+.env*
+skills/
+art/originals/
+logs/
+__pycache__/
+*.local
+delivery/
